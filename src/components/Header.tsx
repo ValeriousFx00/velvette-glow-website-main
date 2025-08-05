@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ShoppingBag, Menu, X, Search, Heart, User } from "lucide-react";
+import { ShoppingBag, Menu, X, Search, User } from "lucide-react";
 
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -39,9 +39,6 @@ const Header = () => {
           <div className="hidden md:flex items-center space-x-4">
             <Button variant="ghost" size="icon">
               <Search className="h-5 w-5" />
-            </Button>
-            <Button variant="ghost" size="icon">
-              <Heart className="h-5 w-5" />
             </Button>
             <Button variant="ghost" size="icon">
               <User className="h-5 w-5" />
@@ -87,9 +84,6 @@ const Header = () => {
               <div className="flex items-center space-x-4 pt-4">
                 <Button variant="ghost" size="icon">
                   <Search className="h-5 w-5" />
-                </Button>
-                <Button variant="ghost" size="icon">
-                  <Heart className="h-5 w-5" />
                 </Button>
                 <Button variant="ghost" size="icon">
                   <User className="h-5 w-5" />
